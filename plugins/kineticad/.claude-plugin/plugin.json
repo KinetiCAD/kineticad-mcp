@@ -19,5 +19,8 @@
     "cadquery",
     "order parts"
   ],
-  "privacyPolicyUrl": "https://kineticad.ai/privacy"
+  "privacyPolicyUrl": "https://kineticad.ai/privacy",
+  "displayName": "KinetiCAD",
+  "supportUrl": "https://kineticad.ai/contact",
+  "documentationUrl": "https://kineticad.ai/agents"
 }
