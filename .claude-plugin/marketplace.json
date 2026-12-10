@@ -1,0 +1,14 @@
+{
+  "name": "kineticad",
+  "owner": { "name": "KinetiCAD", "email": "contact@kineticad.ai" },
+  "metadata": { "description": "Get custom parts CNC machined in the US from Claude Code: check, price and order a part from CadQuery code or a STEP file." },
+  "plugins": [
+    {
+      "name": "kineticad",
+      "source": "./plugins/kineticad",
+      "description": "Check, price and order CNC machined parts from your CAD design (STEP file or CadQuery code). Made by a partner machine shop in the US.",
+      "category": "productivity",
+      "keywords": ["cnc", "machining", "manufacturing", "cad", "step", "cadquery", "order parts", "mcp"]
+    }
+  ]
+}

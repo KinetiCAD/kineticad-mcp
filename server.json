@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.kineticad.get/cnc-parts",
+  "title": "KinetiCAD CNC Parts",
+  "description": "Check, price and order CNC machined parts from a STEP file or your agent's CadQuery code.",
+  "version": "1.0.1",
+  "websiteUrl": "https://kineticad.ai/agents",
+  "icons": [
+    {
+      "src": "https://get.kineticad.ai/assets/img/favicon-32.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "32x32"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://get.kineticad.ai/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/KinetiCAD/kineticad-mcp",
+    "source": "github"
+  }
+}

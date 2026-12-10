@@ -1,0 +1,10 @@
+{
+  "name": "kineticad",
+  "version": "1.0.0",
+  "description": "Check, price and order CNC machined parts from your CAD design (STEP file or CadQuery code). Made by a partner machine shop in the US.",
+  "author": { "name": "KinetiCAD", "email": "contact@kineticad.ai", "url": "https://kineticad.ai" },
+  "homepage": "https://kineticad.ai/agents",
+  "repository": "https://github.com/KinetiCAD/kineticad-mcp",
+  "license": "MIT",
+  "keywords": ["cnc", "machining", "manufacturing", "cad", "step", "cadquery", "order parts"]
+}

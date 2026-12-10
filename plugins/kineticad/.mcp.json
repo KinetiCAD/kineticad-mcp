@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "kineticad": { "type": "http", "url": "https://get.kineticad.ai/mcp" }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "kineticad",
+  "version": "1.0.0",
+  "description": "Check, price and order CNC machined parts from your CAD design (STEP file or CadQuery code).",
+  "mcpServers": {
+    "kineticad": { "httpUrl": "https://get.kineticad.ai/mcp" }
+  }
+}
