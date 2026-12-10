@@ -50,6 +50,20 @@ gemini extensions install https://github.com/KinetiCAD/kineticad-mcp
 
 > Design a NEMA 17 motor mount with slotted holes and tell me what it costs to machine 2 of them.
 
+## Works with your CAD agent
+
+If your agent already designs parts with another tool, KinetiCAD is the step after it: export the part as STEP and send it here for a price and an order.
+
+| You design with | Then |
+|---|---|
+| [build123d-mcp](https://github.com/pzfreo/build123d-mcp), [text-to-cad](https://github.com/earthtojake/text-to-cad), [SOMA](https://github.com/Kai-Jungsthoefel/SOMA) or plain CadQuery / build123d | Export STEP, upload it with the `curl` line below, then `price_part` |
+| [FreeCAD MCP](https://github.com/neka-nat/freecad-mcp), Onshape, Fusion, SolidWorks | Export STEP from the CAD program, then the same |
+| Nothing yet | Let the agent write CadQuery and call `build_part` directly |
+
+Example prompt for an agent with both servers connected:
+
+> Design a NEMA 17 motor mount, export it as STEP, then get a price from KinetiCAD for 2 pieces in aluminum 6061.
+
 ## Tools
 
 | Tool | What it does |
