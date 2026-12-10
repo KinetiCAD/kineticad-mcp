@@ -74,7 +74,7 @@ curl -sS -F file=@part.step -F name="Mounting plate" https://get.kineticad.ai/ap
 
 ## Privacy
 
-Parts are stored on KinetiCAD's own server and kept for 30 days, longer once downloaded or ordered. Email contact@kineticad.ai to have a part deleted sooner.
+Parts are stored on KinetiCAD's own server and kept for 30 days, longer once downloaded or ordered. Email contact@kineticad.ai to have a part deleted sooner. Full privacy policy: [kineticad.ai/privacy](https://kineticad.ai/privacy).
 
 ## Contact
 
