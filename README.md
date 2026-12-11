@@ -58,8 +58,8 @@ If your agent already designs parts with another tool, KinetiCAD is the step aft
 
 | You design with | Then |
 |---|---|
-| Plain CadQuery or build123d 0.12 | Send the code to `build_part` as it is, then `price_part` |
-| [build123d-mcp](https://github.com/pzfreo/build123d-mcp), [text-to-cad](https://github.com/earthtojake/text-to-cad), [SOMA](https://github.com/Kai-Jungsthoefel/SOMA) or build123d 0.13 and newer | Export STEP, upload it with the `curl` line below, then `price_part` |
+| Plain CadQuery or build123d (0.14, most 0.13 scripts run too) | Send the code to `build_part` as it is, then `price_part` |
+| [build123d-mcp](https://github.com/pzfreo/build123d-mcp), [text-to-cad](https://github.com/earthtojake/text-to-cad), [SOMA](https://github.com/Kai-Jungsthoefel/SOMA) or other build123d versions | Export STEP, upload it with the `curl` line below, then `price_part` |
 | [FreeCAD MCP](https://github.com/neka-nat/freecad-mcp), Onshape, Fusion, SolidWorks | Export STEP from the CAD program, then the same |
 | Nothing yet | Let the agent write CadQuery or build123d and call `build_part` directly |
 
@@ -71,7 +71,7 @@ Example prompt for an agent with both servers connected:
 
 | Tool | What it does |
 |---|---|
-| `build_part` | Builds a part from CadQuery or build123d (0.12) code and checks that it is one closed solid a shop can machine. Returns a `part_id`, the measured size, holes and round features, warnings, a picture and a 3D link. |
+| `build_part` | Builds a part from CadQuery or build123d (0.14) code and checks that it is one closed solid a shop can machine. Returns a `part_id`, the measured size, holes and round features, warnings, a picture and a 3D link. |
 | `view_part` | A picture of the part from one side, with its size and features. |
 | `price_part` | The price and delivery date from a machining plan made for the part: setup and machine time at a US shop rate, plus material, line by line. |
 | `request_order` | Sends an order request after the user has seen the price and said yes. No payment is taken; KinetiCAD confirms the price and delivery date by email within 1 business day. |
