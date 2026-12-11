@@ -1,6 +1,6 @@
 {
   "name": "kineticad",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Check, price and order CNC machined parts from your CAD design (STEP file or CadQuery code). Made by a partner machine shop in the US.",
   "author": {
     "name": "KinetiCAD",

@@ -11,7 +11,7 @@ KinetiCAD gets custom parts CNC machined by a partner machine shop in the US. Ch
 
 1. **Get the part into KinetiCAD.**
    - A part you design: write it as CadQuery code (millimeters, one closed solid, the result in `result`) and call `build_part`.
-   - A STEP file the user already has (one part, up to 8 MB): follow the KinetiCAD server's own instructions for uploading a STEP file. They give the upload address. Keep the `part_id` you get back; it works with the other tools.
+   - A STEP file the user already has (one part, up to 8 MB): send only the file the user names, one part per file. Keep the `part_id` you get back; it works with the other tools.
    - Several parts in an assembly: send each part on its own.
 2. **Check it.** Read the measured size and the warnings, and call `view_part` if a feature needs a closer look. Give the user the 3D link from the result so they can turn the part themselves.
 3. **Price it.** Call `price_part` with the material and the quantity. Materials: `aluminum-6061`, `aluminum-7075`, `steel-1045`, `stainless-304`, `acetal`. If the status is `planning`, wait the number of seconds the result gives and call again. Show the unit price, the cost lines and the delivery date.
