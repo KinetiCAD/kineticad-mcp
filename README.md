@@ -1,5 +1,7 @@
 # KinetiCAD MCP server: get CNC machined parts from your AI agent
 
+[![KinetiCAD CNC Parts MCP connector](https://glama.ai/mcp/connectors/ai.kineticad.get/cnc-parts/badges/score.svg)](https://glama.ai/mcp/connectors/ai.kineticad.get/cnc-parts)
+
 Let Claude Code, Cursor, VS Code, Gemini CLI or any MCP client check, price and order a custom CNC machined part from a CAD design: a STEP file you already have, or a part the agent writes as CadQuery code. A partner machine shop in the US makes it.
 
 - **Address:** `https://get.kineticad.ai/mcp` (Streamable HTTP)
