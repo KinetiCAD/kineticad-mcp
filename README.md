@@ -2,7 +2,7 @@
 
 [![KinetiCAD CNC Parts MCP connector](https://glama.ai/mcp/connectors/ai.kineticad.get/cnc-parts/badges/score.svg)](https://glama.ai/mcp/connectors/ai.kineticad.get/cnc-parts)
 
-Let Claude Code, Cursor, VS Code, Gemini CLI or any MCP client check, price and order a custom CNC machined part from a CAD design: a STEP file you already have, or a part the agent writes as CadQuery code. A partner machine shop in the US makes it.
+Let Claude Code, Cursor, VS Code, Gemini CLI or any MCP client check, price and order a custom CNC machined part from a CAD design: a STEP file you already have, or a part the agent writes as CadQuery or build123d code. A partner machine shop in the US makes it.
 
 - **Address:** `https://get.kineticad.ai/mcp` (Streamable HTTP)
 - **No account, no API key.** Checking and pricing are free. An order request takes no payment.
@@ -58,9 +58,10 @@ If your agent already designs parts with another tool, KinetiCAD is the step aft
 
 | You design with | Then |
 |---|---|
-| [build123d-mcp](https://github.com/pzfreo/build123d-mcp), [text-to-cad](https://github.com/earthtojake/text-to-cad), [SOMA](https://github.com/Kai-Jungsthoefel/SOMA) or plain CadQuery / build123d | Export STEP, upload it with the `curl` line below, then `price_part` |
+| Plain CadQuery or build123d 0.12 | Send the code to `build_part` as it is, then `price_part` |
+| [build123d-mcp](https://github.com/pzfreo/build123d-mcp), [text-to-cad](https://github.com/earthtojake/text-to-cad), [SOMA](https://github.com/Kai-Jungsthoefel/SOMA) or build123d 0.13 and newer | Export STEP, upload it with the `curl` line below, then `price_part` |
 | [FreeCAD MCP](https://github.com/neka-nat/freecad-mcp), Onshape, Fusion, SolidWorks | Export STEP from the CAD program, then the same |
-| Nothing yet | Let the agent write CadQuery and call `build_part` directly |
+| Nothing yet | Let the agent write CadQuery or build123d and call `build_part` directly |
 
 Example prompt for an agent with both servers connected:
 
@@ -70,7 +71,7 @@ Example prompt for an agent with both servers connected:
 
 | Tool | What it does |
 |---|---|
-| `build_part` | Builds a part from CadQuery code and checks that it is one closed solid a shop can machine. Returns a `part_id`, the measured size, holes and round features, warnings, a picture and a 3D link. |
+| `build_part` | Builds a part from CadQuery or build123d (0.12) code and checks that it is one closed solid a shop can machine. Returns a `part_id`, the measured size, holes and round features, warnings, a picture and a 3D link. |
 | `view_part` | A picture of the part from one side, with its size and features. |
 | `price_part` | The price and delivery date from a machining plan made for the part: setup and machine time at a US shop rate, plus material, line by line. |
 | `request_order` | Sends an order request after the user has seen the price and said yes. No payment is taken; KinetiCAD confirms the price and delivery date by email within 1 business day. |
